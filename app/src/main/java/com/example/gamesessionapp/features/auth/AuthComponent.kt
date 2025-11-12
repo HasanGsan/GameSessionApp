@@ -60,8 +60,6 @@ class AuthComponent(
         updateFormValidate()
     }
 
-
-
     private fun togglePasswordVisibility() {
         _state.value = _state.value.copy(
             passwordVisible = !_state.value.passwordVisible
